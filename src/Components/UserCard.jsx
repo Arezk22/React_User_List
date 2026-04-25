@@ -18,7 +18,7 @@ function UserCard({ userItem }) {
           src={userItem.image}
           className="card-img-top bg-light"
           alt={`${userItem.firstName} profile`}
-          style={{ height: "200px", objectFit: "cover" }}
+          style={{ height: "200px", objectFit: "contain" }}
         />
         <span
           className="position-absolute top-0 end-0 m-2 shadow-sm"
